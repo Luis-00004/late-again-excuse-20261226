@@ -4,7 +4,7 @@
 ![make.fun rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/Luis-00004/late-again-excuse-20261226/rank.svg)
 ![make.fun reward](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/Luis-00004/late-again-excuse-20261226/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89
+Bounty: [Late Again: The One-Line Excuse Contest](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
 
 ## The excuse
 
